@@ -1,0 +1,27 @@
+[package]
+name = "mat"
+version = "0.4.0"
+edition = "2024"
+description = "cat for markdown - render markdown files beautifully in the terminal"
+license = "MIT"
+keywords = ["markdown", "terminal", "cli", "cat"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+clap = { version = "4.5.53", features = ["derive"] }
+clap_complete = "4.5.64"
+crossterm = "0.29.0"
+dirs = "6.0.0"
+notify = { version = "8.2.0", features = ["macos_fsevent"] }
+pulldown-cmark = "0.13.0"
+regex = "1.12.2"
+reqwest = { version = "0.13.1", features = ["blocking"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.148"
+syntect = "5.3.0"
+termimad = "0.34.1"
+toml = "0.9.10"
+
+[profile.release]
+lto = true
+strip = true
